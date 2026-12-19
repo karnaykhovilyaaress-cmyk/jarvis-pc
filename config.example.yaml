@@ -1,0 +1,27 @@
+# Скопируйте этот файл в config.yaml и поправьте под себя.
+# config.yaml в git не попадает (там могут быть ваши ключи).
+
+wake_words: [джарвис, жарвис, дарвис, jarvis]
+language: ru
+
+# Распознавание речи: tiny (быстро) / base / small (точнее, медленнее)
+whisper_model: small
+# Чувствительность микрофона: меньше число = чувствительнее
+mic_threshold: 0.015
+
+tts_rate: 180
+
+brain:
+  mode: auto            # auto = облако, если есть ключ, иначе локально | local | cloud
+  local:
+    url: http://localhost:11434
+    model: qwen2.5:7b   # ollama pull qwen2.5:7b
+  cloud:
+    api_key: ""         # или переменная окружения ANTHROPIC_API_KEY
+    model: claude-sonnet-5-5
+
+# Свои программы: имя, которое вы говорите -> команда или ссылка
+apps:
+  хром: chrome
+  телеграм: start telegram:
+  ютуб: https://www.youtube.com
