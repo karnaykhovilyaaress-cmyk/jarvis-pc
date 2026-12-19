@@ -23,5 +23,5 @@ brain:
 # Свои программы: имя, которое вы говорите -> команда или ссылка
 apps:
   хром: chrome
-  телеграм: start telegram:
+  телеграм: «start telegram:»
   ютуб: https://www.youtube.com
